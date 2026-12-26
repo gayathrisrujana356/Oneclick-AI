@@ -1,0 +1,8 @@
+{
+  "name": "ONE CLICK",
+  "description": "Advanced AI Video Growth Analyst for social media creators to maximize viral potential. Predict virality, optimize hooks, and grow your audience with AI-driven insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
